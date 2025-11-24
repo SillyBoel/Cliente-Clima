@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Cliente + Clima</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>SmartWeather</h1>
+
+  <form id="cliente">
+    <input type="text" id="nome" placeholder="nome completo" required>
+    <input type="email" id="email" placeholder="email" required>
+    <input type="tel" id="telefone" placeholder="telefone" required>
+
+    <input type="text" id="cep" placeholder="cep" required>
+    <input type="text" id="logradouro" placeholder="logradouro" readonly>
+    <input type="text" id="bairro" placeholder="bairro" readonly>
+    <input type="text" id="cidade" placeholder="cidade" readonly>
+    <input type="text" id="estado" placeholder="estado" readonly>
+
+    <button type="submit">Salvar Cadastro</button>
+  </form>
+
+  <div id="clima" class="hidden">
+    <h2>Clima da Cidade</h2>
+    <p><strong>Temperatura:</strong> <span id="cidadezin"></span> <span id="temperatura"></span></p>
+    <p><strong>Hora Local:</strong> <span id="hora"></span></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
